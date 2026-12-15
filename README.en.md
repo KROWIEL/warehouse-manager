@@ -11,7 +11,7 @@ receipts, detailed stats with Excel export, and barcode scanning on iPhone.
 [![CI](https://github.com/KROWIEL/warehouse-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/KROWIEL/warehouse-manager/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-22c55e)](LICENSE)
 
-**[Project site](https://krowiel.github.io/warehouse-manager/)** ·
+**[Project site](https://asadykau.by/#store-manager)** ·
 **[Quick start](#quick-start)** ·
 **[Русский](README.md)**
 

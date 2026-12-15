@@ -15,7 +15,7 @@ Self-hosted веб-приложение: товары с настраиваем�
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-**[Сайт проекта](https://krowiel.github.io/warehouse-manager/)** ·
+**[Сайт проекта](https://asadykau.by/ru/#store-manager)** ·
 **[Быстрый старт](#быстрый-старт)** ·
 **[English](README.en.md)**
 
